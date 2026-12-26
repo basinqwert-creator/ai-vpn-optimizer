@@ -20,3 +20,5 @@ Companion-приложение для уже установленного Proton
 Это debug APK для личной установки, не релизная сборка. Не загружай в репозиторий приватные ключи, VPN-конфиги или пароли.
 
 Параметры: minSdk 26, targetSdk 36, Kotlin 2.0.21, AGP 8.9.1.
+
+Build workflow: `.github/workflows/build-apk.yml` (Android SDK setup corrected).
